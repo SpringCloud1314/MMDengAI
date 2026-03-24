@@ -1,0 +1,135 @@
+"id","user_id","email","status","error_message","account_record_id","registration_log_id","duration_ms","started_at","finished_at","created_at","updated_at"
+1,1,NULL,"RUNNING",NULL,NULL,NULL,NULL,"2026-03-14 23:47:18",NULL,"2026-03-14 23:47:18","2026-03-14 15:47:17"
+2,1,"ygu8zfcjmj@qinggu1314.dpdns.org","SUCCESS",NULL,2,NULL,20121,"2026-03-15 00:34:47","2026-03-15 00:35:07","2026-03-15 00:34:47","2026-03-14 16:35:06"
+3,1,"bmx5hqzezu@qinggu1314.dpdns.org","FAILED","提交注册表单失败: 400 {
+  ""error"": {
+    ""message"": ""Invalid authorization step."",
+    ""type"": ""invalid_request_error"",
+    ""param"": null,
+    ""code"": ""invalid_auth_step""
+  }
+}",NULL,1,5900,"2026-03-15 13:13:59","2026-03-15 13:14:05","2026-03-15 13:13:59","2026-03-15 05:14:04"
+4,1,"qs5g9h8p5d@qinggu1314.dpdns.org","FAILED","OAuth 授权请求失败: illegal_parameter(47)",NULL,2,2650,"2026-03-15 13:24:06","2026-03-15 13:24:09","2026-03-15 13:24:06","2026-03-15 05:24:08"
+5,1,"ptwfldzqk3@qinggu1314.dpdns.org","FAILED","未获取到 oai-did",NULL,3,3113,"2026-03-15 13:28:06","2026-03-15 13:28:09","2026-03-15 13:28:06","2026-03-15 05:28:08"
+6,1,"9xd2mgpsar@qinggu1314.dpdns.org","FAILED","未获取到 oai-did",NULL,4,2717,"2026-03-15 13:28:54","2026-03-15 13:28:57","2026-03-15 13:28:54","2026-03-15 05:28:56"
+7,1,"j3zwacwl0q@qinggu1314.dpdns.org","FAILED","Sentinel 请求失败: illegal_parameter(47)",NULL,5,4893,"2026-03-15 13:31:07","2026-03-15 13:31:12","2026-03-15 13:31:07","2026-03-15 05:31:12"
+8,1,"4uwhsxghja@qinggu1314.dpdns.org","FAILED","注册流程异常: illegal_parameter(47)",NULL,6,5634,"2026-03-15 13:43:40","2026-03-15 13:43:46","2026-03-15 13:43:40","2026-03-15 05:43:46"
+9,1,"h2z2fc7zzd@qinggu1314.dpdns.org","SUCCESS",NULL,3,7,23292,"2026-03-15 13:47:13","2026-03-15 13:47:36","2026-03-15 13:47:13","2026-03-15 05:47:36"
+10,2,"c4hg3nd3fj@qinggu1314.dpdns.org","SUCCESS",NULL,4,8,18088,"2026-03-15 14:55:54","2026-03-15 14:56:12","2026-03-15 14:55:54","2026-03-15 06:56:11"
+11,2,"ascdepd43s@qinggu1314.dpdns.org","SUCCESS",NULL,5,9,25192,"2026-03-15 15:46:06","2026-03-15 15:46:31","2026-03-15 15:46:06","2026-03-15 07:46:30"
+12,2,"ld53h5rbih@qinggu1314.dpdns.org","FAILED","提交注册表单失败: 400 {
+  ""error"": {
+    ""message"": ""Invalid authorization step."",
+    ""type"": ""invalid_request_error"",
+    ""param"": null,
+    ""code"": ""invalid_auth_step""
+  }
+}",NULL,10,7393,"2026-03-15 16:34:46","2026-03-15 16:34:53","2026-03-15 16:34:46","2026-03-15 08:34:52"
+13,2,"0s42nf3h5n@qinggu1314.dpdns.org","FAILED","提交注册表单失败: 400 {
+  ""error"": {
+    ""message"": ""Invalid authorization step."",
+    ""type"": ""invalid_request_error"",
+    ""param"": null,
+    ""code"": ""invalid_auth_step""
+  }
+}",NULL,11,7005,"2026-03-15 16:46:38","2026-03-15 16:46:45","2026-03-15 16:46:38","2026-03-15 08:46:44"
+14,2,"f4jf3gp1en@qinggu1314.dpdns.org","FAILED","提交注册表单失败: 400 {
+  ""error"": {
+    ""message"": ""Invalid authorization step."",
+    ""type"": ""invalid_request_error"",
+    ""param"": null,
+    ""code"": ""invalid_auth_step""
+  }
+}",NULL,12,3652,"2026-03-15 16:46:51","2026-03-15 16:46:54","2026-03-15 16:46:51","2026-03-15 08:46:53"
+15,2,"3udfo1kpu0@qinggu1314.dpdns.org","FAILED","提交注册表单失败: 400 {
+  ""error"": {
+    ""message"": ""Invalid authorization step."",
+    ""type"": ""invalid_request_error"",
+    ""param"": null,
+    ""code"": ""invalid_auth_step""
+  }
+}",NULL,13,3670,"2026-03-15 16:46:52","2026-03-15 16:46:56","2026-03-15 16:46:52","2026-03-15 08:46:55"
+16,2,"3y126cz88m@qinggu1314.dpdns.org","FAILED","提交注册表单失败: 400 {
+  ""error"": {
+    ""message"": ""Invalid authorization step."",
+    ""type"": ""invalid_request_error"",
+    ""param"": null,
+    ""code"": ""invalid_auth_step""
+  }
+}",NULL,14,15361,"2026-03-15 17:02:56","2026-03-15 17:03:12","2026-03-15 17:02:56","2026-03-15 09:03:10"
+17,2,"gepn0wijkp@qinggu1314.dpdns.org","FAILED","提交注册表单失败: 400 {
+  ""error"": {
+    ""message"": ""Invalid authorization step."",
+    ""type"": ""invalid_request_error"",
+    ""param"": null,
+    ""code"": ""invalid_auth_step""
+  }
+}",NULL,15,18852,"2026-03-15 17:05:44","2026-03-15 17:06:03","2026-03-15 17:05:44","2026-03-15 09:06:02"
+18,2,"3z6y9vuyrx@qinggu1314.dpdns.org","FAILED","提交注册表单失败: 400 {
+  ""error"": {
+    ""message"": ""Invalid authorization step."",
+    ""type"": ""invalid_request_error"",
+    ""param"": null,
+    ""code"": ""invalid_auth_step""
+  }
+}",NULL,16,21285,"2026-03-15 17:33:16","2026-03-15 17:33:38","2026-03-15 17:33:16","2026-03-15 09:33:36"
+19,2,"xfvl1di1tw@qinggu1314.dpdns.org","SUCCESS",NULL,6,17,19493,"2026-03-15 17:38:46","2026-03-15 17:39:05","2026-03-15 17:38:46","2026-03-15 09:39:04"
+20,3,"cpf5jq2q4u@qinggu1314.dpdns.org","FAILED","提交注册表单失败: 400 {
+  ""error"": {
+    ""message"": ""Invalid authorization step."",
+    ""type"": ""invalid_request_error"",
+    ""param"": null,
+    ""code"": ""invalid_auth_step""
+  }
+}",NULL,18,5819,"2026-03-15 17:49:27","2026-03-15 17:49:33","2026-03-15 17:49:27","2026-03-15 09:49:32"
+21,3,"yw5k70fd8x@qinggu1314.dpdns.org","FAILED","提交注册表单失败: 400 {
+  ""error"": {
+    ""message"": ""Invalid authorization step."",
+    ""type"": ""invalid_request_error"",
+    ""param"": null,
+    ""code"": ""invalid_auth_step""
+  }
+}",NULL,19,6052,"2026-03-15 18:11:12","2026-03-15 18:11:18","2026-03-15 18:11:12","2026-03-15 10:11:17"
+22,3,"9a1sa6by0z@qinggu1314.dpdns.org","FAILED","提交注册表单失败: 400 {
+  ""error"": {
+    ""message"": ""Invalid authorization step."",
+    ""type"": ""invalid_request_error"",
+    ""param"": null,
+    ""code"": ""invalid_auth_step""
+  }
+}",NULL,20,6703,"2026-03-15 18:16:06","2026-03-15 18:16:13","2026-03-15 18:16:06","2026-03-15 10:16:11"
+23,3,"s97w6vlgzc@qinggu1314.dpdns.org","FAILED","提交注册表单失败: 400 {
+  ""error"": {
+    ""message"": ""Invalid authorization step."",
+    ""type"": ""invalid_request_error"",
+    ""param"": null,
+    ""code"": ""invalid_auth_step""
+  }
+}",NULL,21,5510,"2026-03-15 18:25:04","2026-03-15 18:25:10","2026-03-15 18:25:04","2026-03-15 10:25:09"
+24,3,"zxjtr5wxvg@qinggu1314.dpdns.org","FAILED","提交注册表单失败: 400 {
+  ""error"": {
+    ""message"": ""Invalid authorization step."",
+    ""type"": ""invalid_request_error"",
+    ""param"": null,
+    ""code"": ""invalid_auth_step""
+  }
+}",NULL,22,5457,"2026-03-15 18:35:17","2026-03-15 18:35:23","2026-03-15 18:35:17","2026-03-15 10:35:22"
+25,3,"bnkq6tcn73@qinggu1314.dpdns.org","FAILED","提交注册表单失败: 400 {
+  ""error"": {
+    ""message"": ""Invalid authorization step."",
+    ""type"": ""invalid_request_error"",
+    ""param"": null,
+    ""code"": ""invalid_auth_step""
+  }
+}",NULL,23,4182,"2026-03-15 18:37:08","2026-03-15 18:37:12","2026-03-15 18:37:08","2026-03-15 10:37:11"
+26,3,"7im18ph2w3@qinggu1314.dpdns.org","FAILED","提交注册表单失败: 400 {
+  ""error"": {
+    ""message"": ""Invalid authorization step."",
+    ""type"": ""invalid_request_error"",
+    ""param"": null,
+    ""code"": ""invalid_auth_step""
+  }
+}",NULL,24,4500,"2026-03-15 18:48:11","2026-03-15 18:48:15","2026-03-15 18:48:11","2026-03-15 10:48:15"
+27,3,"n48wu5qnoo@qinggu1314.dpdns.org","SUCCESS",NULL,7,25,22328,"2026-03-15 18:55:43","2026-03-15 18:56:05","2026-03-15 18:55:43","2026-03-15 10:56:04"
+28,3,"s1yr4e9t8b@qinggu1314.dpdns.org","SUCCESS",NULL,8,26,20799,"2026-03-15 19:59:03","2026-03-15 19:59:23","2026-03-15 19:59:02","2026-03-15 11:59:23"
+29,3,"2m3w6e712p@qinggu1314.dpdns.org","SUCCESS",NULL,9,27,24069,"2026-03-15 20:02:20","2026-03-15 20:02:44","2026-03-15 20:02:20","2026-03-15 12:02:43"

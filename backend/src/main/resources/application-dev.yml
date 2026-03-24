@@ -1,0 +1,34 @@
+spring:
+  datasource:
+    url: ${SPRING_DATASOURCE_URL:jdbc:mysql://127.0.0.1:3306/MMDengGPT?useUnicode=true&characterEncoding=utf8&useSSL=false&serverTimezone=Asia/Shanghai&allowPublicKeyRetrieval=true&createDatabaseIfNotExist=true}
+    username: ${SPRING_DATASOURCE_USERNAME:root}
+    password: ${SPRING_DATASOURCE_PASSWORD:change-me}
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    hikari:
+      maximum-pool-size: 10
+      minimum-idle: 5
+      connection-timeout: 30000
+
+  flyway:
+    enabled: true
+
+  data:
+    redis:
+      host: ${SPRING_DATA_REDIS_HOST:127.0.0.1}
+      port: ${SPRING_DATA_REDIS_PORT:6379}
+      password: ${SPRING_DATA_REDIS_PASSWORD:}
+      database: ${SPRING_DATA_REDIS_DATABASE:0}
+
+logging:
+  level:
+    com.monquiet.autogpt: DEBUG
+    org.springframework.web: INFO
+
+app:
+  proxy:
+    registration-pool: ${APP_PROXY_REGISTRATION_POOL:}
+  auth:
+    debug-code: ${APP_AUTH_DEBUG_CODE:true}
+    use-python-aligned-flow: true
+    use-v4-strict-flow: ${APP_USE_V4_STRICT_FLOW:false}
+    skip-net-check: false

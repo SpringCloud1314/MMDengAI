@@ -1,0 +1,40 @@
+server:
+  port: ${SERVER_PORT:8080}
+  address: ${SERVER_ADDRESS:127.0.0.1}
+
+spring:
+  datasource:
+    url: ${SPRING_DATASOURCE_URL}
+    username: ${SPRING_DATASOURCE_USERNAME}
+    password: ${SPRING_DATASOURCE_PASSWORD}
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    hikari:
+      maximum-pool-size: ${SPRING_DATASOURCE_HIKARI_MAXIMUM_POOL_SIZE:10}
+      minimum-idle: ${SPRING_DATASOURCE_HIKARI_MINIMUM_IDLE:5}
+      connection-timeout: ${SPRING_DATASOURCE_HIKARI_CONNECTION_TIMEOUT:30000}
+
+  flyway:
+    enabled: true
+
+  data:
+    redis:
+      host: ${SPRING_DATA_REDIS_HOST:127.0.0.1}
+      port: ${SPRING_DATA_REDIS_PORT:6379}
+      password: ${SPRING_DATA_REDIS_PASSWORD:}
+      database: ${SPRING_DATA_REDIS_DATABASE:0}
+
+logging:
+  level:
+    com.monquiet.autogpt: INFO
+    org.springframework.web: INFO
+
+app:
+  default-mail:
+    db-pool-cache:
+      enabled: ${APP_DEFAULT_MAIL_DB_POOL_CACHE_ENABLED:true}
+      redis-key: ${APP_DEFAULT_MAIL_DB_POOL_CACHE_REDIS_KEY:default_mail_pool:v1}
+      ttl-seconds: ${APP_DEFAULT_MAIL_DB_POOL_CACHE_TTL_SECONDS:86400}
+  auth:
+    debug-code: false
+    use-python-aligned-flow: ${APP_USE_PYTHON_ALIGNED_FLOW:true}
+    skip-net-check: ${APP_SKIP_NET_CHECK:false}

@@ -1,0 +1,84 @@
+server:
+  port: 8080
+
+spring:
+  profiles:
+    active: dev
+
+  application:
+    name: MMDengGPT
+
+  data:
+    redis:
+      host: ${SPRING_DATA_REDIS_HOST:127.0.0.1}
+      port: ${SPRING_DATA_REDIS_PORT:6379}
+      password: ${SPRING_DATA_REDIS_PASSWORD:}
+      database: ${SPRING_DATA_REDIS_DATABASE:0}
+
+# MyBatis-Plus config
+mybatis-plus:
+  mapper-locations: classpath:mapper/**/*.xml
+  type-aliases-package: com.monquiet.autogpt.entity
+  configuration:
+    map-underscore-to-camel-case: true
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
+  global-config:
+    db-config:
+      id-type: auto
+      logic-delete-field: deleted
+      logic-delete-value: 1
+      logic-not-delete-value: 0
+
+  flyway:
+    enabled: true
+    baseline-on-migrate: true
+    locations: classpath:db/migration
+
+  jackson:
+    date-format: yyyy-MM-dd HH:mm:ss
+    time-zone: Asia/Shanghai
+
+# App custom config
+app:
+  timezone: ${APP_TIMEZONE:Asia/Shanghai}
+  encryption:
+    secret-key: ${APP_ENCRYPTION_SECRET_KEY:}
+    legacy-keys: ${APP_ENCRYPTION_LEGACY_KEYS:}
+  default-mail:
+    db-pool-cache:
+      enabled: ${APP_DEFAULT_MAIL_DB_POOL_CACHE_ENABLED:true}
+      redis-key: ${APP_DEFAULT_MAIL_DB_POOL_CACHE_REDIS_KEY:default_mail_pool:v1}
+      ttl-seconds: ${APP_DEFAULT_MAIL_DB_POOL_CACHE_TTL_SECONDS:86400}
+  proxy:
+    url: ${APP_PROXY_URL:}
+    registration-pool: ${APP_PROXY_REGISTRATION_POOL:}
+    pool:
+      token-import-dir: ${APP_PROXY_POOL_TOKEN_IMPORT_DIR:}
+  profile:
+    base-dir: ${APP_PROFILE_BASE_DIR:/opt/mmdeng-gpt/profiles}
+    backup-dir: ${APP_PROFILE_BACKUP_DIR:/opt/mmdeng-gpt/profile-backups}
+    login-url: ${APP_PROFILE_LOGIN_URL:https://chatgpt.com/}
+    launch-mode: ${APP_PROFILE_LAUNCH_MODE:WEB_ONLY}
+  auth:
+    require-header: ${APP_AUTH_REQUIRE_HEADER:true}
+    allow-user-id-header: ${APP_AUTH_ALLOW_USER_ID_HEADER:false}
+    mock-user-id: ${APP_AUTH_MOCK_USER_ID:}
+    session-days: ${APP_AUTH_SESSION_DAYS:30}
+    debug-code: ${APP_AUTH_DEBUG_CODE:false}
+    oauth-use-impersonator: ${APP_OAUTH_USE_IMPERSONATOR:false}
+    oauth-use-proxy: ${APP_OAUTH_USE_PROXY:true}
+    use-python-aligned-flow: ${APP_USE_PYTHON_ALIGNED_FLOW:false}
+    use-v4-strict-flow: ${APP_USE_V4_STRICT_FLOW:false}
+    skip-net-check: ${APP_SKIP_NET_CHECK:false}
+    mail:
+      from: ${APP_AUTH_MAIL_FROM:}
+      subject-prefix: ${APP_AUTH_MAIL_SUBJECT_PREFIX:[MMDengGPT]}
+  turnstile:
+    site-key: ${APP_TURNSTILE_SITE_KEY:}
+    secret: ${APP_TURNSTILE_SECRET:}
+  key:
+    max-error-count: 5
+    lock-duration-minutes: 30
+  quota:
+    custom-config-max: 3
+    default-max: 1

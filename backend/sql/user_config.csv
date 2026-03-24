@@ -1,0 +1,4 @@
+"id","user_id","mail_domain","cf_mail_api_base","admin_passwords_enc","has_custom_config","created_at","updated_at","proxy_url"
+1,1,"qinggu1314.dpdns.org","https://apimail.qinggu1314.dpdns.org","9tkBWXt68lo18kbfJAHvdQ==",0,"2026-03-14 14:52:23","2026-03-14 14:52:23",NULL
+2,2,"123.dada","1212.ada","3uA9Lv4ILAAnxyDTL2ixWA==",1,"2026-03-15 16:33:07","2026-03-15 09:32:53",NULL
+3,3,"qinggu1314.dpdns.org","https://apimail.qinggu1314.dpdns.org","9tkBWXt68lo18kbfJAHvdQ==",0,"2026-03-15 17:49:03","2026-03-15 12:33:44",NULL
